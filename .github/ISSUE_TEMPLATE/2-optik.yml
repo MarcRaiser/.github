@@ -1,0 +1,57 @@
+name: "🎨 Optik"
+description: Etwas sieht nicht gut aus oder ist schlecht zu bedienen (Farben, Abstände, Darstellung).
+title: "Optik: "
+labels: ["optik"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Hinweis:** Betrifft es ein Bauteil, das in allen Apps gleich aussieht (z. B. Auswahlfeld, Kalender, Anmeldeseite), gehört das Issue ins Repo **core-design**.
+  - type: textarea
+    id: beschreibung
+    attributes:
+      label: Kurze Beschreibung
+      description: Was stört? Ein, zwei Sätze reichen.
+    validations:
+      required: true
+  - type: input
+    id: seite
+    attributes:
+      label: Welche Seite? (optional)
+      placeholder: "z. B. Übersicht, Einstellungen …"
+    validations:
+      required: false
+  - type: dropdown
+    id: geraet
+    attributes:
+      label: Gerät (optional)
+      multiple: true
+      options:
+        - Handy
+        - Tablet
+        - PC
+    validations:
+      required: false
+  - type: textarea
+    id: soll
+    attributes:
+      label: Wie soll es sein? (optional)
+    validations:
+      required: false
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot (optional)
+      description: Bild einfach hier einfügen (Strg+V) oder hineinziehen. Am Handy über das Bild-Symbol anhängen.
+    validations:
+      required: false
+  - type: dropdown
+    id: dringend
+    attributes:
+      label: Dringend? (optional)
+      description: Bei „ja“ bitte rechts zusätzlich das Label „dringend“ setzen.
+      options:
+        - nein
+        - ja
+    validations:
+      required: false

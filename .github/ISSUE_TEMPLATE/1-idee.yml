@@ -1,0 +1,31 @@
+name: "💡 Idee"
+description: Neue Funktion oder Verbesserung vorschlagen. Wird erst bewertet (Aufwand, Spur), dann entscheidet der Owner.
+title: "Idee: "
+labels: ["idee"]
+body:
+  - type: textarea
+    id: beschreibung
+    attributes:
+      label: Kurze Beschreibung
+      description: Was soll möglich sein? Ein, zwei Sätze reichen.
+      placeholder: "Ich möchte …"
+    validations:
+      required: true
+  - type: textarea
+    id: wozu
+    attributes:
+      label: Wozu? (optional)
+      description: Was hast du davon? Am besten mit „damit ich …“.
+      placeholder: "… damit ich …"
+    validations:
+      required: false
+  - type: dropdown
+    id: dringend
+    attributes:
+      label: Dringend? (optional)
+      description: Bei „ja“ bitte rechts zusätzlich das Label „dringend“ setzen.
+      options:
+        - nein
+        - ja
+    validations:
+      required: false
