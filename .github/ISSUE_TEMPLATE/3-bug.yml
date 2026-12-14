@@ -1,0 +1,58 @@
+name: "🐞 Bug"
+description: Etwas funktioniert nicht wie erwartet (kleiner Fehler, App läuft aber).
+title: "Bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Achtung:** Ist die App ausgefallen oder sind Daten falsch? Dann **kein Issue** anlegen, sondern sofort im App-Projekt `/hotfix-triage` starten.
+  - type: textarea
+    id: beschreibung
+    attributes:
+      label: Kurze Beschreibung
+      description: Was ist passiert? Ein, zwei Sätze reichen.
+    validations:
+      required: true
+  - type: textarea
+    id: gemacht
+    attributes:
+      label: Was hast du gemacht? (optional)
+      description: Schritt für Schritt, damit sich der Fehler nachstellen lässt.
+      placeholder: "1. … 2. … 3. …"
+    validations:
+      required: false
+  - type: textarea
+    id: erwartet
+    attributes:
+      label: Was hättest du erwartet? (optional)
+    validations:
+      required: false
+  - type: dropdown
+    id: geraet
+    attributes:
+      label: Gerät (optional)
+      multiple: true
+      options:
+        - Handy
+        - Tablet
+        - PC
+    validations:
+      required: false
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot (optional)
+      description: Bild einfach hier einfügen (Strg+V) oder hineinziehen. Am Handy über das Bild-Symbol anhängen.
+    validations:
+      required: false
+  - type: dropdown
+    id: dringend
+    attributes:
+      label: Dringend? (optional)
+      description: Bei „ja“ bitte rechts zusätzlich das Label „dringend“ setzen.
+      options:
+        - nein
+        - ja
+    validations:
+      required: false
