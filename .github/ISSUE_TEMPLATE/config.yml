@@ -1,4 +1,4 @@
-# Zentrale Issue-Formulare fuer alle Repos von MarcRaiser (Idee, Optik, Bug).
+# Zentrale Issue-Formulare fuer alle Repos von MarcRaiser (Idee, Optik, Bug, Auftrag).
 # Greift nur in Repos OHNE eigenen Ordner .github/ISSUE_TEMPLATE.
-# Leere Issues sind aus: Beim Anlegen wird immer eine der drei Arten gewaehlt.
+# Leere Issues sind aus: Beim Anlegen wird immer eine der vier Arten gewaehlt.
 blank_issues_enabled: false

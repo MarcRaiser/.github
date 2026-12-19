@@ -1,0 +1,59 @@
+name: "📦 Auftrag"
+description: Übergabe aus einem anderen Projekt. Das Issue ist die komplette Startnachricht und wird im Zielprojekt ohne erneute Freigabe abgearbeitet, Ende immer mit Pull-Request.
+title: "Auftrag: "
+# Formulare koennen Labels nicht je nach Auswahl setzen. Deshalb immer das sichere
+# Label auftrag-mitarbeit; bei Auswahl "auto" das Label von Hand auf auftrag-auto umstellen.
+labels: ["auftrag-mitarbeit"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Regel: `.agency/memory/arbeitsweise.md` §1.21 in der Vorlage. Wir kommunizieren ausschließlich auf Deutsch, der Owner ist Einsteiger: Anleitungen immer nur einen Schritt auf einmal.
+  - type: textarea
+    id: ziel
+    attributes:
+      label: Ziel
+      description: Was soll am Ende erreicht sein? Konkret und abgegrenzt, auch was ausdrücklich nicht dazugehört.
+    validations:
+      required: true
+  - type: input
+    id: plan_nr
+    attributes:
+      label: Plan-Nr. (optional)
+      description: Aufgaben-Nummer aus dem Plan, z. B. „C4“.
+    validations:
+      required: false
+  - type: textarea
+    id: grundlagen
+    attributes:
+      label: Grundlagen
+      description: Was vorher zu lesen ist (Dateien, Pläne, Artefakt-Links, verwandte Issues).
+    validations:
+      required: true
+  - type: textarea
+    id: rahmen
+    attributes:
+      label: Rahmen
+      description: Grenzen der Arbeit.
+      value: "Eigener Branch, am Ende Pull-Request mit „Closes #…“, nichts mergen, releasen oder deployen ohne den Owner. Keine neue Bibliothek ohne ADR."
+    validations:
+      required: true
+  - type: input
+    id: herkunft
+    attributes:
+      label: Herkunft
+      description: Aus welchem Projekt, wann vom Owner freigegeben.
+      placeholder: "Dachprojekt Konsolidierung, freigegeben am TT.MM.JJJJ"
+    validations:
+      required: true
+  - type: dropdown
+    id: art
+    attributes:
+      label: Art des Auftrags
+      description: "Im Zweifel „mitarbeit“. Bei „auto“ rechts das Label von auftrag-mitarbeit auf auftrag-auto umstellen."
+      options:
+        - "mitarbeit – braucht den Owner (Server, PowerShell, Entscheidung)"
+        - "auto – rein technisch, endet mit Pull-Request, nie Merge, Deploy oder Server"
+      default: 0
+    validations:
+      required: true
